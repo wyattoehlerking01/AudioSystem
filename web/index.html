@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AudioSystem — Gateway UI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>AudioSystem</h1>
+        <p class="subtitle">Local Gateway — Device Management & Logs</p>
+      </header>
+
+      <main>
+        <section class="panel">
+          <h2>Paired / Discovered Devices</h2>
+          <div id="devices" class="list">
+            <!-- skeletons or devices rendered here -->
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Audit Logs</h2>
+          <div id="logs" class="logs">
+            <!-- logs rendered here -->
+          </div>
+        </section>
+      </main>
+
+      <div id="toasts" class="toasts" aria-live="polite"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

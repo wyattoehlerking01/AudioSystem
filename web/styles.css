@@ -1,0 +1,40 @@
+:root{
+  --bg:#0f1720;
+  --panel:#0b1220;
+  --muted:#94a3b8;
+  --primary:#2dd4bf;
+  --accent:#60a5fa;
+  --danger:#fb7185;
+  --surface:#081016;
+  --glass: rgba(255,255,255,0.03);
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#071018);color:#e6eef4;margin:0;padding:20px}
+.app{max-width:960px;margin:0 auto}
+.header{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
+.subtitle{color:var(--muted);margin:0}
+.panel{background:var(--panel);padding:16px;border-radius:8px;margin-bottom:16px;box-shadow:0 2px 8px rgba(2,6,23,0.6)}
+.list{display:flex;flex-direction:column;gap:10px}
+.device{display:flex;align-items:center;justify-content:space-between;padding:12px;border-radius:8px;background:var(--glass)}
+.device .meta{display:flex;flex-direction:column;gap:4px}
+.device .name{font-weight:600}
+.device .addr{color:var(--muted);font-size:13px}
+.btn{padding:8px 12px;border-radius:6px;border:0;cursor:pointer;font-weight:600}
+.btn-primary{background:var(--primary);color:#04201c}
+.btn-ghost{background:transparent;color:var(--primary);border:1px solid rgba(255,255,255,0.04)}
+.btn-danger{background:var(--danger);color:#2b0a0f}
+.logs{max-height:300px;overflow:auto;padding-top:8px}
+.log{padding:8px;border-radius:6px;background:rgba(255,255,255,0.02);margin-bottom:8px;font-size:13px}
+
+/* skeleton */
+.skeleton{animation:shimmer 1.2s linear infinite;background:linear-gradient(90deg,#0b1220 25%, #0f1a24 50%, #0b1220 75%);background-size:200% 100%;border-radius:6px;height:48px}
+@keyframes shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
+
+/* toasts */
+.toasts{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:8px;z-index:1000}
+.toast{min-width:220px;padding:10px 12px;border-radius:8px;background:#071827;color:#dff8f5;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+.toast.warn{background:#2b2f3a;color:#fff}
+.toast.info{background:var(--accent);color:#05233a}
+.toast .close{float:right;background:transparent;border:0;color:inherit}
+
+@media (max-width:640px){body{padding:12px}.app{padding:0}}
